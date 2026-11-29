@@ -1,11 +1,11 @@
-const CACHE_NAME = 'tokeru-v1';
+const CACHE_NAME = 'tokeru-v2';
 const APP_SHELL = [
   './',
   './index.html',
   './style.css',
   './app.js',
   './manifest.webmanifest',
-  './icons/icon.svg'
+  './icons/app-icon.png'
 ];
 
 self.addEventListener('install', event => {
