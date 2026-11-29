@@ -1,8 +1,10 @@
-const CACHE_NAME = 'tokeru-v2';
+const CACHE_NAME = 'tokeru-v4';
 const APP_SHELL = [
   './',
   './index.html',
   './style.css',
+  './coin.css',
+  './review.css',
   './app.js',
   './manifest.webmanifest',
   './icons/app-icon.png'
